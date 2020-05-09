@@ -8,3 +8,5 @@ Un saludo!!
 dejo mi contacto:
 twitter: fernandogmunoz
 blog: fernandogmunoz.wordpress.com
+
+[Descargate la ppt aqui](https://github.com/fernandgomunoz/ActoresMSCoders/blob/master/Introduccion%20a%20Actores.pptx)
